@@ -1,5 +1,3 @@
 - [[Home]]
-
 ---
-
 - [[Setting Up Models]]
