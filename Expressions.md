@@ -1,5 +1,3 @@
-# Expressions
-
 Expressions let characters “emote” visually during chats. After a character sends a message, NarratrixAI classifies the emotional tone and shows the best‑matching image from that character’s Expression Pack. Set up expressions per [[Character|Setting Up Characters]] and drive them with a dedicated [[Chat Template]] that runs a lightweight classification prompt.
 
 In the Expressions panel:
