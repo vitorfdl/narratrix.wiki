@@ -5,9 +5,6 @@ NarratrixAI’s Chat / Worlds is where you roleplay, plan scenes, and run campai
 > Tip  
 > Press Ctrl+T to create a new chat. Press Ctrl+W to close the current chat and return to it later.
 
-> Note  
-> This wiki is in progress and currently includes the Model Setup guide and this Chat / Worlds page. More topics are coming soon.
-
 <p align="center">
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/e5887a31-b38a-4e31-bbbb-93b8004534f4" />
 </p>
