@@ -1,5 +1,3 @@
-# Chat Template
-
 The Chat Template panel is the control center for a Chat / World. It selects the model, applies your [[Prompt Format Template]], attaches world [[Lorebooks]], and sets limits that control context and responses. You can keep unique templates per chat or reuse the same template across multiple chats.
 
 You can also reference Chat Templates in other features like [[Summarization]] and [[Expressions]] to keep behavior consistent.
