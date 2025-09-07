@@ -1,5 +1,3 @@
-# Setting Up Characters
-
 The Characters page lists every character you’ve added to NarratrixAI. From here you can browse cards, search, and filter by tags. Characters are first-class citizens: the details you enter flow directly into Chat / Worlds via templates, avatars, and expressions.
 
 <p align=center>
