@@ -63,6 +63,8 @@ Examples:
 
 Providers expose parameters that change model behavior. NarratrixAI shows only the fields your selected model supports and hides unsupported ones automatically.
 
+<img width="440" alt="image" src="https://github.com/user-attachments/assets/960a0874-ae9f-49bf-ac94-d4e45bfca3a2" />
+
 You can add a parameter and check it's help (?) icon for basic documentation on what the parameter does.
 
 ---
