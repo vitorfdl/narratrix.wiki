@@ -90,7 +90,7 @@ New users should stick with Chat Completion mode. It's the default option and th
 
 Chat Completion delegates prompt formatting to the LLM provider, which handles the correct syntax for user and assistant message alternation based on how the model was trained. Local engines like llamacpp automatically infer this from the model's tokenization configuration.
 
-Text Completion gives power users complete control over prompt syntax through Inference Templates. You can import templates from other platforms like SillyTavern. This feature deserves its own detailed tutorial.
+Text Completion gives power users complete control over prompt syntax through [[Inference Template]]. You can import templates from other platforms like SillyTavern. This feature deserves its own detailed tutorial.
 
 > Note  
 > If you’re new to LLMs or just want reliable results quickly, stick with Chat Completion.
@@ -103,17 +103,3 @@ Max Concurrency controls how many parallel API calls the system can make. Some s
 
 > Note  
 > Concurrency mainly helps when running multiple chats at once or when using Agents (Agents support is planned).
-
----
-
-## 6) Inference Templates (Text Completion)
-
-When using Text Completion, configure:
-- System/User/Assistant blocks
-- Turn separators and stop sequences
-- BOS/EOS tokens and special markers (depends on the model)
-
-Recommended steps:
-1. Start from a known-good template for your model family (e.g., Llama 3 Instruct).
-2. Test short prompts and validate stop conditions.
-3. Save template variations for specific use cases (creative RP vs. concise utility).
