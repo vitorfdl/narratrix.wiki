@@ -4,9 +4,8 @@ To use NarratrixAI for your roleplaying and chatting sessions, you need at least
   <img width="640" alt="image" src="https://github.com/user-attachments/assets/7755ff80-f4fb-46a9-bfcb-f3b39156ee47" />
 </p>
 
-> Note
-> You must configure at least one model before starting a chat in NarratrixAI.
-
+> Note  
+> You must configure at least one model before starting a chat in NarratrixAI.  
 > Image, Audio and Database Models are placeholder <u>and not yet available</u>.
 
 ## 1) Supported Engines
@@ -72,7 +71,7 @@ When the verify button turns green, your integration works and you can use this 
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/4443fdff-33c5-4112-9efa-fb5b1e73ad94" />
 
 
-> Tip
+> Tip  
 > After a successful verify, start a new chat and choose this model in your Chat Template.
 
 ---
@@ -93,7 +92,7 @@ Chat Completion delegates prompt formatting to the LLM provider, which handles t
 
 Text Completion gives power users complete control over prompt syntax through Inference Templates. You can import templates from other platforms like SillyTavern. This feature deserves its own detailed tutorial.
 
-> Note
+> Note  
 > If you’re new to LLMs or just want reliable results quickly, stick with Chat Completion.
 
 ---
@@ -102,7 +101,7 @@ Text Completion gives power users complete control over prompt syntax through In
 
 Max Concurrency controls how many parallel API calls the system can make. Some services limit request rates - AWS Bedrock Opus allows only two requests per minute, for example. Local users might set this to 1 due to hardware limitations.
 
-> Note
+> Note  
 > Concurrency mainly helps when running multiple chats at once or when using Agents (Agents support is planned).
 
 ---
