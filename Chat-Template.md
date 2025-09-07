@@ -7,47 +7,24 @@ You can also reference Chat Templates in other features like [[Summarization]] a
 > Note  
 > Bracketed names like [[Prompt Format Template]] are dynamic links in this wiki. Keep them as-is.
 
+<p align="center">
+<img width="340" alt="image" src="https://github.com/user-attachments/assets/c5d93ee1-085c-48f9-9eb4-b203c4b5fee4" />
+</p>
+
 ---
 
 ## Main Settings
-
 These settings determine how the LLM runs your session.
 
-- Model  
-  Choose from models you integrated in [[Setting Up Models]]. This is the engine that generates participant replies.
+- **Model**: Choose from models you integrated in [[Setting Up Models]]. This is the engine that generates participant replies.
+- **Format**: Pick the [[Prompt Format Template]] used to build each participant’s prompt (system + message layout).
+- **Lorebooks**: Select one or more [[Lorebooks]] to inject world or character knowledge when relevant.
+- **Context Size**: The maximum tokens sent to the model. When the limit is reached, NarratrixAI drops the oldest messages to stay within budget. Check your provider’s max context for the chosen model.
+- **Lorebook Budget**: Token budget reserved for lorebook injections. If no lorebook is selected, nothing is reserved.
+- **Response Length**: The maximum tokens allowed in a single participant response.
+- **Max Depth**: The maximum number of past messages eligible for inclusion in the prompt. Lower values keep focus tight; higher values keep longer-running threads.
 
-- Format  
-  Pick the [[Prompt Format Template]] used to build each participant’s prompt (system + message layout).
-
-- Lorebooks  
-  Select one or more [[Lorebooks]] to inject world or character knowledge when relevant.
-
-- Context Size  
-  The maximum tokens sent to the model. When the limit is reached, NarratrixAI drops the oldest messages to stay within budget. Check your provider’s max context for the chosen model.
-
-- Lorebook Budget  
-  Token budget reserved for lorebook injections. If no lorebook is selected, nothing is reserved.
-
-- Response Length  
-  The maximum tokens allowed in a single participant response.
-
-- Max Depth  
-  The maximum number of past messages eligible for inclusion in the prompt. Lower values keep focus tight; higher values keep longer-running threads.
-
-About tokens: tokens are model-specific chunks of text. As a rough rule, 1 token ≈ 0.75 words in English. Always validate limits against your model’s documentation.
-
----
-
-## Managing Templates
-
-Use the menu beside the template name to:
-- New Template
-- Duplicate (good for variants like “RP Longform” vs “RP Fast”)
-- Edit Name
-- Import / Export (share with teammates or back up)
-- Delete
-
-This lets you keep purpose-built templates for different play styles or providers.
+> About tokens: tokens are model-specific chunks of text. As a rough rule, 1 token ≈ 0.75 words in English. Always validate limits against your model’s documentation.
 
 ---
 
@@ -61,7 +38,7 @@ Roles:
 - System — injected into the system section of the [[Prompt Format Template]]
 
 Position:
-- Top of Conversation
+- Top of Conversation 
 - Bottom of Conversation
 - At specific Depth
 
