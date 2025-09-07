@@ -4,9 +4,6 @@ The Chat Template panel is the control center for a Chat / World. It selects the
 
 You can also reference Chat Templates in other features like [[Summarization]] and [[Expressions]] to keep behavior consistent.
 
-> Note  
-> Bracketed names like [[Prompt Format Template]] are dynamic links in this wiki. Keep them as-is.
-
 <p align="center">
 <img width="340" alt="image" src="https://github.com/user-attachments/assets/c5d93ee1-085c-48f9-9eb4-b203c4b5fee4" />
 </p>
