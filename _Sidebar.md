@@ -12,6 +12,7 @@
   - [[User Character Sheet]]
   - [[Expressions]]
   - [[Messages]]
-  - [[Generate and Quick Buttons]]
+     - [[Summarization]]
+  - [[Generate and Quick Actions]]
 - [[Lorebooks]]
 - [[Agents]]
