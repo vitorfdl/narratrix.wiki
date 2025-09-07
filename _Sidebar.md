@@ -3,7 +3,7 @@
 ---
 ### Application
 - [[Setting Up Models]]
-- [[Settign Up Characters]]
+- [[Setting Up Characters]]
 - [[Starting a Chat/World]]
   - [[Chat Template]]
   - [[Participants]]
@@ -12,3 +12,5 @@
   - [[Expressions]]
   - [[Messages]]
   - [[Generate and Quick Buttons]]
+- [[Lorebooks]]
+- [[Agents]]
