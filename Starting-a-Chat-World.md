@@ -28,12 +28,13 @@ Once you create a chat, configure these panels first:
 2. [[Participants]] — add at least one [[character|Setting Up Character]] participant who can reply to you.
 3. Optionally, configure a [[Chapter]] for your session.
 4. Optionally, configure the [[User Character Sheet]] to impersonate a character as your persona.
-5. If something doesn't work properly, use the [[Debugging]] Tool to visualize LLM's details by pressing **CTRL + `** in your keyboard
 
 From there, type your first message in Generate and click Send. Use the quick buttons to:
 - Impersonate a character for the next message
 - Create summaries and breakpoints
 - Rework a response if it misses the tone or detail you need
+
+> If something doesn't work properly, use the [[Debugging]] Tool to visualize LLM's details by pressing **CTRL + `** in your keyboard
 
 ---
 
