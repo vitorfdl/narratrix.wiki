@@ -32,6 +32,10 @@ These settings determine how the LLM runs your session.
 
 Add prompts you can toggle on/off without editing your main [[Prompt Format Template]]. Each custom prompt defines a Role and a Position.
 
+<p align="center">
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/31f762a7-9342-4fbf-9723-20959c03c00b" />
+</p>
+
 Roles:
 - User — inserted as your user message
 - Character — inserted as a specific character participant
@@ -47,7 +51,8 @@ Examples:
 - Scene framing for the next few turns (User, At specific Depth - 2)
 - Character voice primer (User, Bottom of Conversation)
 
-> Prefilling: If your model supports prefilling, you may use this feature to setup a `Character` prompt at the `Bottom of Conversation`.
+> Prefilling  
+> If your model supports prefilling, you may use this feature to setup a `Character` prompt at the `Bottom of Conversation`.
 
 > Tip  
 > You can build lightweight chats using only Custom Prompts and a minimal [[Prompt Format Template]]. You’ll lose some template‑level conditions and structure, but it’s fast for experiments.
