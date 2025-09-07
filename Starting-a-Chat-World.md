@@ -9,7 +9,6 @@ NarratrixAI’s Chat / Worlds is where you roleplay, plan scenes, and run campai
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/e5887a31-b38a-4e31-bbbb-93b8004534f4" />
 </p>
 
----
 
 ## Prerequisites
 
