@@ -107,7 +107,7 @@ Max Concurrency controls how many parallel API calls the system can make. Some s
 
 ---
 
-## 6) Inference Templates (Text Completion)
+## 7) Inference Templates (Text Completion)
 
 When using Text Completion, configure:
 - System/User/Assistant blocks
