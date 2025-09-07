@@ -7,9 +7,9 @@ The Characters page lists every character you’ve added to NarratrixAI. From he
 
 </p>
 
-- Personality and name can be pulled into any Chat Template using placeholders.
-- Avatars appear on every message the character sends in Chat / Worlds.
-- Expression Packs drive dynamic images in the Expressions panel during chats.
+- Personality and name can be pulled into any [[Chat Template]] using placeholders.
+- Avatars appear on every message the character sends in [[Starting a Chat/World]].
+- Expression Packs drive dynamic images in the [[Expressions]] panel during chats.
 
 Top bar actions:
 - Search by name
@@ -37,7 +37,7 @@ Top bar actions:
 
 ## Personality / Description
 
-This text is available to your Prompt Format Template through placeholders like `{{character.personality}}`. Despite the field name, how you wire it into your template determines how the LLM uses it.
+This text is available to your [[Prompt Format Template]] through placeholders like `{{character.personality}}`. Despite the field name, how you wire it into your template determines how the LLM uses it.
 
 What to include for roleplay:
 - Physical description and notable traits
@@ -46,13 +46,11 @@ What to include for roleplay:
 - Abilities, limits, important relationships
 - Canon facts you want consistently enforced
 
-Keep it concise but specific. Long walls of text increase token use and can dilute voice.
-
 ---
 
 ## Expression Pack
 
-Expression Packs power the Expressions panel in Chat / Worlds so the character’s image can change based on mood or context.
+Expression Packs power the [[Expressions]] panel in Chat / Worlds so the character’s image can change based on mood or context.
 
 <p align=center>
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/be2a6026-db02-4f7b-bace-361d1c60933f" />
@@ -77,7 +75,7 @@ Management tips:
 
 ## Custom System Prompt
 
-Use this field to override the system prompt defined in your Prompt Format Template for this specific character.
+Use this field to override the system prompt defined in your [[Prompt Format Template]] for this specific character.
 
 - Leave it blank to use the global/template system prompt.
 - When set, it replaces the entire system section for messages authored by this character.
@@ -89,7 +87,7 @@ Use this field to override the system prompt defined in your Prompt Format Templ
 
 ## Character Lorebooks
 
-Attach one Lorebook to a character to inject character-specific knowledge automatically whenever the character replies.
+Attach one [[Lorebooks]] to a character to inject character-specific knowledge automatically whenever the character replies.
 
 <p align=center>
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/b2ee79c8-b558-4cb9-9628-ee0b2775d3fa" />
