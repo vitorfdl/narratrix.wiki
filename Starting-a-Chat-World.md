@@ -27,13 +27,13 @@ Then click Create New Chat to start a blank session.
 
 Chat / Worlds uses a movable, resizable grid of panels. You can dock panels anywhere or unpin them to the chat sidebar.
 
-- Messages: Shows all user, assistant, and system messages in the session.
-- Generate: Your compose area. Type messages, trigger actions, and use quick buttons like Impersonate or Summary.
-- Participants: Lists all participants in the chat/world. Add or remove participants and trigger specific participant replies.
-- Chat Template: The core configuration for how the model responds (context size, response length, lorebook budget, format, inference settings).
-- Character Sheet: Lets you impersonate an existing character to speak as that persona. Future versions will add inventory and more per‑character controls.
-- Chapters: Breaks the session into segments with distinct context. Chapters can inject scenario prompts into the Chat Template to shift tone, rules, or location.
-- Expressions: Dynamically shows an image for the most recent character response. Requires the character to have Expressions configured.
+- [[Chat Template]]: The core configuration for how the model responds (context size, response length, lorebook budget, format, inference settings).
+- [[Messages]]: Shows all user, assistant, and system messages in the session.
+- [[Generate and Quick Actions]]: Your compose area. Type messages, trigger actions, and use quick buttons like Impersonate or Summary.
+- [[Participants]]: Lists all participants in the chat/world. Add or remove participants and trigger specific participant replies.
+- [[User Character Sheet]]: Lets you impersonate an existing character to speak as that persona. Future versions will add inventory and more per‑character controls.
+- [[Chapters]]: Breaks the session into segments with distinct context. Chapters can inject scenario prompts into the Chat Template to shift tone, rules, or location.
+- [[Expressions]]: Dynamically shows an image for the most recent character response. Requires the character to have Expressions configured.
 
 ---
 
