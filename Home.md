@@ -9,9 +9,9 @@ NarratrixAI is an AI‑powered tabletop roleplaying platform that helps you run 
 > Note  
 > This wiki is in progress. For now, it includes the Model Setup guide. More topics (characters, templates, chapters, lorebooks) are coming soon.
 
-If you would like to report a bug or are having difficulty using NarratrixAI, please open a GitHub issue, join the Discord for help. We are also happy to review and take (code contributions)[https://github.com/vitorfdl/Narratrix/pulls].
-- (Report an issue)[https://github.com/vitorfdl/Narratrix/issues]
-- (Join Discord)[https://discord.gg/Q69R4aWCFR]
+If you would like to report a bug or are having difficulty using NarratrixAI, please open a GitHub issue, join the Discord for help. We are also happy to review and take [code contributions](https://github.com/vitorfdl/Narratrix/pulls).
+- [Report an issue](https://github.com/vitorfdl/Narratrix/issues)
+- [Join Discord](https://discord.gg/Q69R4aWCFR)
 
 ---
 
