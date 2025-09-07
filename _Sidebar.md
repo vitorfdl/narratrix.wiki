@@ -18,5 +18,5 @@
 - [[Lorebooks]]
 - [[Agents]]
 - [[Settings]]
+  - [[Profiles]]
   - [[Censorship]]
-  - 
