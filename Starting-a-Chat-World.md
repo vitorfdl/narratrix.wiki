@@ -25,7 +25,7 @@ Then click Create New Chat to start a blank session.
 Once you create a chat, configure these panels first:
 
 1. [[Chat Template]] — required to start chatting. Pick your model, format (e.g., Basic Chat Experience), and set context size, response length, and other inference fields. Attach lorebooks if needed.
-2. [[Participants]] — add at least one [[Setting Up Character]](character) participant who can reply to you.
+2. [[Participants]] — add at least one [[Setting Up Character|character]] participant who can reply to you.
 3. Optionally, configure a [[Chapter]] for your session.
 4. Optionally, configure the [[User Character Sheet]] to impersonate a character as your persona.
 
