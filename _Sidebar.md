@@ -7,6 +7,7 @@
 - [[Setting Up Characters]]
 - [[Starting a Chat/World]]
   - [[Chat Template]]
+    - [[Prompt Format Template]]
   - [[Participants]]
   - [[Chapters]]
   - [[User Character Sheet]]
@@ -16,3 +17,6 @@
   - [[Generate and Quick Actions]]
 - [[Lorebooks]]
 - [[Agents]]
+- [[Settings]]
+  - [[Censorship]]
+  - 
