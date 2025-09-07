@@ -11,13 +11,15 @@ You can also reference Chat Templates in other features like [[Summarization]] a
 ## Main Settings
 These settings determine how the LLM runs your session.
 
-- **Model**: Choose from models you integrated in [[Setting Up Models]]. This is the engine that generates participant replies.
-- **Format**: Pick the [[Prompt Format Template]] used to build each participant’s prompt (system + message layout).
-- **Lorebooks**: Select one or more [[Lorebooks]] to inject world or character knowledge when relevant.
-- **Context Size**: The maximum tokens sent to the model. When the limit is reached, NarratrixAI drops the oldest messages to stay within budget. Check your provider’s max context for the chosen model.
-- **Lorebook Budget**: Token budget reserved for lorebook injections. If no lorebook is selected, nothing is reserved.
-- **Response Length**: The maximum tokens allowed in a single participant response.
-- **Max Depth**: The maximum number of past messages eligible for inclusion in the prompt. Lower values keep focus tight; higher values keep longer-running threads.
+| Setting | Description |
+|---|---|
+| Model | Choose from models you integrated in [Setting Up Models]. This is the engine that generates participant replies. |
+| Format | Pick the [Prompt Format Template] used to build each participant’s prompt (system + message layout). |
+| Lorebooks | Select one or more [Lorebooks] to inject world or character knowledge when relevant. |
+| Context Size | The maximum tokens sent to the model. When the limit is reached, NarratrixAI drops the oldest messages to stay within budget. Check your provider’s max context for the chosen model. |
+| Lorebook Budget | Token budget reserved for lorebook injections. If no lorebook is selected, nothing is reserved. |
+| Response Length | The maximum tokens allowed in a single participant response. |
+| Max Depth | The maximum number of past messages eligible for inclusion in the prompt. Lower values keep focus tight; higher values keep longer-running threads. |
 
 > About tokens: tokens are model-specific chunks of text. As a rough rule, 1 token ≈ 0.75 words in English. Always validate limits against your model’s documentation.
 
