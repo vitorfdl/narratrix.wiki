@@ -1,7 +1,7 @@
 NarratrixAI is an AI‑powered tabletop roleplaying platform that helps you run character chats and full campaigns with dynamic, responsive storytelling. Connect cloud or local LLMs, organize characters and chapters, and manage lore—all in a fast, cross‑platform desktop app.
 
 - Getting Started
-  - [Model Setup Tutorial](#) — connect a provider, verify, and configure inference
+  - [Models](#) — connect a provider, verify, and configure inference
 - Downloads: [Windows | macOS | Linux](https://narratrixai.com/#download)
 - Latest Release: [GitHub Releases](https://github.com/vitorfdl/Narratrix/releases/latest)
 - Community: [Discord Server](https://discord.gg/Q69R4aWCFR)
