@@ -23,6 +23,22 @@ Then click Create New Chat to start a blank session.
 
 ---
 
+## Getting Started
+
+Once you create a chat, configure these panels first:
+
+1. [[Chat Template]] — required to start chatting. Pick your model, format (e.g., Basic Chat Experience), and set context size, response length, and other inference fields. Attach lorebooks if needed.
+2. [[Participants]] — add at least one character participant who can reply to you. You can also add yourself or NPCs for multi‑party scenes.
+3. Optionally, configure a [[Chapter]] for your session.
+4. Optionally, configure the [[User Character Sheet]] to impersonate a character as your persona.
+
+From there, type your first message in Generate and click Send. Use the quick buttons to:
+- Impersonate a character for the next message
+- Create summaries and breakpoints
+- Rework a response if it misses the tone or detail you need
+
+---
+
 ## Panels
 
 Chat / Worlds uses a movable, resizable grid of panels. You can dock panels anywhere or unpin them to the chat sidebar.
@@ -40,19 +56,3 @@ Chat / Worlds uses a movable, resizable grid of panels. You can dock panels anyw
 ## Chat Sidebar
 
 When you unpin a panel, it moves to the chat’s sidebar for quick access. Use this to keep the canvas clean while keeping important tools one click away.
-
----
-
-## Getting Started
-
-Once you create a chat, configure these panels first:
-
-1. [[Chat Template]] — required to start chatting. Pick your model, format (e.g., Basic Chat Experience), and set context size, response length, and other inference fields. Attach lorebooks if needed.
-2. [[Participants]] — add at least one character participant who can reply to you. You can also add yourself or NPCs for multi‑party scenes.
-3. Optionally, configure a [[Chapter]] for your session.
-4. Optionally, configure the [[User Character Sheet]] to impersonate a character as your persona.
-
-From there, type your first message in Generate and click Send. Use the quick buttons to:
-- Impersonate a character for the next message
-- Create summaries and breakpoints
-- Rework a response if it misses the tone or detail you need
