@@ -15,6 +15,7 @@
   - [[Messages]]
      - [[Summarization]]
   - [[Generate and Quick Actions]]
+  - [[Debugging]]
 - [[Lorebooks]]
 - [[Agents]]
 - [[Settings]]
