@@ -1,5 +1,3 @@
-# Debugging Tool
-
 The Debugging Tool shows exactly what NarratrixAI sent to the model and what came back. It’s the fastest way to verify your [[Prompt Format Template]], [[Chat Template]] settings, inference parameters, and token usage during a Chat / World session.
 
 Press Ctrl+` (backtick) in any chat to open the tool. It captures a snapshot for each model call so you can inspect prompts, parameters, raw outputs, and stats.
