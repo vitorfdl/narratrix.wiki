@@ -1,5 +1,3 @@
-# Home
-
 NarratrixAI is an AI‑powered tabletop roleplaying platform that helps you run character chats and full campaigns with dynamic, responsive storytelling. Connect cloud or local LLMs, organize characters and chapters, and manage lore—all in a fast, cross‑platform desktop app.
 
 - Getting Started
