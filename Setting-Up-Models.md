@@ -85,7 +85,7 @@ Click the model card to open advanced options, including inference formatting.
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/816e2a00-3da3-4009-a85d-aae38f181d18" />
 </p>
 
-###** Chat Completion vs Text Completion**
+### **Chat Completion vs Text Completion**
 
 New users should stick with Chat Completion mode. It's the default option and the only mode available for API services like OpenAI and Anthropic.
 
