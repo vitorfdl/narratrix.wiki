@@ -6,7 +6,7 @@ The Characters page lists every character you’ve added to NarratrixAI. From he
 </p>
 
 - Personality and name can be pulled into any [[Chat Template]] using placeholders.
-- Avatars appear on every message the character sends in [[Starting a Chat/World]].
+- Avatars appear on every message the character sends in [[Chat/World|Starting a Chat/World]].
 - Expression Packs drive dynamic images in the [[Expressions]] panel during chats.
 
 Top bar actions:
@@ -48,7 +48,7 @@ What to include for roleplay:
 
 ## Expression Pack
 
-Expression Packs power the [[Expressions]] panel in Chat / Worlds so the character’s image can change based on mood or context.
+Expression Packs power the [[Expression|Expressions]] panel in Chat / Worlds so the character’s image can change based on mood or context.
 
 <p align=center>
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/be2a6026-db02-4f7b-bace-361d1c60933f" />
@@ -85,7 +85,7 @@ Use this field to override the system prompt defined in your [[Prompt Format Tem
 
 ## Character Lorebooks
 
-Attach one [[Lorebooks]] to a character to inject character-specific knowledge automatically whenever the character replies.
+Attach one [[Lorebook|Lorebooks]] to a character to inject character-specific knowledge automatically whenever the character replies.
 
 <p align=center>
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/b2ee79c8-b558-4cb9-9628-ee0b2775d3fa" />
