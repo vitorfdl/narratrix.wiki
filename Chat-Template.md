@@ -50,7 +50,7 @@ Examples:
 > If your model supports prefilling, you may use this feature to setup a `Character` prompt at the `Bottom of Conversation`.
 
 > Tip  
-> You can build lightweight chats using only Custom Prompts and a minimal [[Prompt Format Template]]. You’ll lose some template‑level conditions and structure, but it’s fast for experiments.
+> You can build lightweight chats using only Custom Prompts and a minimal [[Prompt Format Template]]. You’ll lose some section‑level conditions, but it’s fast for experiments.
 
 ---
 
