@@ -98,7 +98,7 @@ Text Completion gives power users complete control over prompt syntax through In
 
 ---
 
-## 6) Max Concurrency
+## 5) Max Concurrency
 
 Max Concurrency controls how many parallel API calls the system can make. Some services limit request rates - AWS Bedrock Opus allows only two requests per minute, for example. Local users might set this to 1 due to hardware limitations.
 
@@ -107,7 +107,7 @@ Max Concurrency controls how many parallel API calls the system can make. Some s
 
 ---
 
-## 7) Inference Templates (Text Completion)
+## 6) Inference Templates (Text Completion)
 
 When using Text Completion, configure:
 - System/User/Assistant blocks
