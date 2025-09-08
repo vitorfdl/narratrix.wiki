@@ -25,7 +25,7 @@ Use this to stage scenes, pause an NPC, or temporarily remove an agent from deci
 
 ## Automatic Responses
 
-When you send a message from the [[Generation]] panel:
+When you send a message from the [[Generation|Generate and Quick Actions]] panel:
 - NarratrixAI triggers participants in the order shown in the panel (top to bottom).
 - Each enabled Character or Agent generates one turn using the active [[Chat Template]] and its model settings.
 - You can reorder participants to control who speaks first.
