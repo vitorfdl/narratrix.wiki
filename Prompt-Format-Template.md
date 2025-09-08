@@ -76,7 +76,7 @@ You’re the roleplay master.
 Here are your character details: {{char.personality}}
 ```
 
-> Tip
+> Tip  
 > You can use `\n` for breaking lines.
 
 ---
