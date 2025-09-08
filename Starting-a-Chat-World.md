@@ -44,7 +44,7 @@ When you unpin a panel, it moves to the chat’s sidebar for quick access. Use t
 
 ---
 
-Tabs
+## Tabs
 You can keep multiple chats open in the Chat/World tabs.
 - You can drag and drop the table to move its position.
 - Right-click a tab to rename, duplicate, or delete it.
