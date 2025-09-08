@@ -52,8 +52,7 @@ Behind the scenes:
 ## Placeholders and Templates
 
 Participants affect several template features:
-- `{{groups}}`, `{{participants}}`, or character‑scoped placeholders resolve based on enabled entries.
-- The order of participants can influence formatting sections in your [[Prompt Format Template]] such as “Current Cast.”
+- `{{groups}}`, or character‑scoped placeholders resolve based on enabled entries.
 - Quick Actions configured to “Stream as Participant” will post as the next speaking participant or swap the last message from that same participant. See [[Generation|Generate and Quick Actions]] for Output Types.
 
 ---
