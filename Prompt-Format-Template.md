@@ -29,15 +29,18 @@ The template supports multiple sections that can be conditionally injected. You 
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/0612ec37-570b-42e0-8123-3a7bad494d3a" />
 </p>
 
-- Context: Always included.
-- Chapter Context: Included when the active Chapter provides a scenario or instructions.
-- Character Context: Included when the speaking character has a Personality/Description.
-- User-context: Included when you have a [[User Character Sheet]] (speak-as-user).
-- Character-memory: Not yet available. Will include memory for the speaking character.
-- User-memory: Not yet available. Will include memory for the user character.
-- Lorebook-top: Inserts [[Lorebooks]] content targeted to the “top” region.
-- Lorebook-bottom: Inserts [[Lorebooks]] content targeted to the “bottom” region.
-- Custom Field: Always available, free‑form content.
+
+| Field               | Description                                                                                                   |
+|---------------------|---------------------------------------------------------------------------------------------------------------|
+| Context             | Always included.                                                                                               |
+| Chapter Context     | Included when the active Chapter provides a scenario or instructions.                                          |
+| Character Context   | Included when the speaking character has a Personality/Description.                                            |
+| User-context        | Included when you have a [[User Character Sheet]] (speak-as-user).                                             |
+| Character-memory    | Not yet available. Will include memory for the speaking character.                                             |
+| User-memory         | Not yet available. Will include memory for the user character.                                                 |
+| Lorebook-top        | Inserts [[Lorebooks]] content targeted to the “top” region.                                                    |
+| Lorebook-bottom     | Inserts [[Lorebooks]] content targeted to the “bottom” region.                                                 |
+| Custom Field        | Always available, free‑form content.                                                                           |
 
 You can rename any section by clicking its title—useful for labeling house rules, content boundaries, or style guides.
 
