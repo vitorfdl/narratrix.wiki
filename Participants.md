@@ -8,7 +8,7 @@ Use the Participants panel to assemble who is present in a Chat / World: your Us
 > You can trigger a single participant to speak by clicking the Play button on their row.
 
 <p align="center">
-<img width="640" alt="image" src="https://github.com/user-attachments/assets/86ca50a4-06d1-4326-b8c4-a5b4e3b904fe" />
+<img width="440" alt="image" src="https://github.com/user-attachments/assets/86ca50a4-06d1-4326-b8c4-a5b4e3b904fe" />
 </p>
 
 ---
@@ -54,7 +54,7 @@ Behind the scenes:
 Participants affect several template features:
 - `{{groups}}`, `{{participants}}`, or character‑scoped placeholders resolve based on enabled entries.
 - The order of participants can influence formatting sections in your [[Prompt Format Template]] such as “Current Cast.”
-- Quick Actions configured to “Stream as Participant” will post as the next speaking participant or swap the last message from that same participant. See [[Generation]] for Output Types.
+- Quick Actions configured to “Stream as Participant” will post as the next speaking participant or swap the last message from that same participant. See [[Generations]] for Output Types.
 
 ---
 
