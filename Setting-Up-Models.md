@@ -45,7 +45,7 @@ Pick the engine that matches how and where you run your model.
 4. Click **Verify Connection**.
 
 <p align="center">
-<img width="260" alt="image" src="https://github.com/user-attachments/assets/d14ece18-a87f-4fbe-a710-d4b8bf03ca18" />
+<img width="460" alt="image" src="https://github.com/user-attachments/assets/d14ece18-a87f-4fbe-a710-d4b8bf03ca18" />
 </p>
 
 ---
