@@ -1,5 +1,3 @@
-# Chat / Worlds
-
 NarratrixAI’s Chat / Worlds is where you roleplay, plan scenes, and run campaigns. A “chat” can be a simple one‑to‑one conversation with a character or a full world with multiple participants, chapters, and prompts. As development continues, more world‑building features will land here.
 
 > Tip  
