@@ -50,6 +50,9 @@ Chat / Worlds uses a movable, resizable grid of panels. You can dock panels anyw
 - [[Chapters]]: Breaks the session into segments with distinct context. Chapters can inject scenario prompts into the Chat Template to shift tone, rules, or location.
 - [[Expressions]]: Dynamically shows an image for the most recent character response. Requires the character to have Expressions configured.
 
+> Note  
+> The position of your panels are shared across all your Chat/Worlds.
+
 ---
 
 ## Chat Sidebar
