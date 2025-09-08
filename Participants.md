@@ -1,7 +1,3 @@
-
-
-# Participants
-
 Use the Participants panel to assemble who is present in a Chat / World: your User, one or more [[Characters|Characters]], and optional [[Agents]]. This controls who can speak, who can be addressed by placeholders, and who auto‑responds when you post a message.
 
 - Your User is always present and cannot be removed.
