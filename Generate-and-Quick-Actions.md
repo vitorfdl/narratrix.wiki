@@ -1,5 +1,3 @@
-# Generation
-
 The Generation panel is your main input area. Type a message and press your configured send shortcut (set in [[Settings]]) to post as the user. NarratrixAI immediately applies the active [[Chat Template]]: it composes the final prompt with your [[Prompt Format Template]], [[Lorebooks]], and inference parameters, then sends it to the selected model.
 
 > Tip  
