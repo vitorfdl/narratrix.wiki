@@ -90,7 +90,7 @@ New users should stick with Chat Completion mode. It's the default option and th
 
 Chat Completion delegates prompt formatting to the LLM provider, which handles the correct syntax for user and assistant message alternation based on how the model was trained. Local engines like llamacpp automatically infer this from the model's tokenization configuration.
 
-Text Completion gives power users complete control over prompt syntax through [[Inference Template]]. You can import templates from other platforms like SillyTavern. This feature deserves its own detailed tutorial.
+Text Completion gives power users complete control over prompt syntax through [[Inference Template]]. You can import templates from other platforms like SillyTavern.
 
 > Note  
 > If you’re new to LLMs or just want reliable results quickly, stick with Chat Completion.
