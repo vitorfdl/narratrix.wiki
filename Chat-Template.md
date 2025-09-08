@@ -43,13 +43,13 @@ Position:
 - Bottom of Conversation
 - At specific Depth
 
+> Prefilling  
+> If your model supports prefilling, you may use this feature to setup a `Character` prompt at the `Bottom of Conversation`.
+
 Examples:
 - “Safety rails” or content boundaries (System, Top of Conversation)
 - Scene framing for the next few turns (User, At specific Depth - 2)
 - Character voice primer (User, Bottom of Conversation)
-
-> Prefilling  
-> If your model supports prefilling, you may use this feature to setup a `Character` prompt at the `Bottom of Conversation`.
 
 > Tip  
 > You can build lightweight chats using only Custom Prompts and a minimal [[Prompt Format Template]]. You’ll lose some section‑level conditions, but it’s fast for experiments.
