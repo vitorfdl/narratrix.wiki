@@ -38,6 +38,20 @@ From there, type your first message in Generate and click Send. Use the quick bu
 
 ---
 
+## Chat Sidebar
+
+When you unpin a panel, it moves to the chat’s sidebar for quick access. Use this to keep the canvas clean while keeping important tools one click away.
+
+---
+
+Tabs
+You can keep multiple chats open in the Chat/World tabs.
+- You can drag and drop the table to move its position.
+- Right-click a tab to rename, duplicate, or delete it.
+- Click the `+` button to add a new tab or reopen an existing one.
+
+---
+
 ## Panels
 
 Chat / Worlds uses a movable, resizable grid of panels. You can dock panels anywhere or unpin them to the chat sidebar.
@@ -52,9 +66,3 @@ Chat / Worlds uses a movable, resizable grid of panels. You can dock panels anyw
 
 > Note  
 > The position of your panels are shared across all your Chat/Worlds.
-
----
-
-## Chat Sidebar
-
-When you unpin a panel, it moves to the chat’s sidebar for quick access. Use this to keep the canvas clean while keeping important tools one click away.
