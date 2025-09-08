@@ -9,7 +9,7 @@ The User Character Sheet lets you play the chat as a defined persona. You pick (
 > The sheet is per Chat / World. You can play different personas in different chats without changing the underlying character records.
 
 <p align="center">
-<img width="640" alt="image" src="https://github.com/user-attachments/assets/4450cf99-d78f-4dab-af42-1840c01bece1" />
+<img width="540" alt="image" src="https://github.com/user-attachments/assets/4450cf99-d78f-4dab-af42-1840c01bece1" />
 </p>
 
 
