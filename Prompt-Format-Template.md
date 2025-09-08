@@ -1,5 +1,3 @@
-# Prompt Format Template
-
 A Prompt Format Template is part of a [[Chat Template]]. It controls how NarratrixAI builds and post‑processes messages before sending them to the LLM. The template shapes the final prompt with your chosen structure, sections, separators, and optional reasoning wrappers. This lets you tune behavior per [[Model|Setting Up Models]] without rewriting chats.
 
 When the LLM replies as a [[Character|Setting Up Characters]] or you trigger [[Quick Buttons|Generate and Quick Actions]], NarratrixAI formats the input and injects sections into the model’s System Prompt according to this template.
