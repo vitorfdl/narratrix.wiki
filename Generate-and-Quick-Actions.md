@@ -67,4 +67,4 @@ Example (rewrite utility):
 
 - Each Quick Action can use a different [[Chat Template]] than the main chat. This lets you run tools with strict parameters (low temperature, tight Response Length) while keeping your story template creative.  
 - Use System Prompt Override for small variants without cloning templates (e.g., “Write only bullet points”).  
-- Debug actions with the [[Debugging Tool]] to inspect Payload, Parameters, and the raw Response.
+- Debug actions with the [[Debugging Tool|Debugging]] to inspect Payload, Parameters, and the raw Response.
