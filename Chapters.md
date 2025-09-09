@@ -58,9 +58,8 @@ These integrate with your [[Prompt Format Template]] sections (e.g., “Chapter 
 ## Advanced Settings (planned)
 
 Upcoming features aim to:
-- Feed chapter‑scoped memory into [[Character Lorebooks]] or Chat Memory.
+- Feed chapter‑scoped memory into [[Lorebooks]] or persistent World Memory.
 - Attach Agents to detect chapter completion and route to the next chapter automatically.
-- Export/import chapters as shareable scene packs.
 
 ---
 
