@@ -1,4 +1,4 @@
-The User Character Sheet lets you play the chat as a defined persona. You pick (or create) a [[Characters|Setting up Characters]] and bind it to “Your Character” for the current Chat / World. NarratrixAI then exposes that persona to prompts and templates so the model can treat you as an in‑world character rather than a generic user.
+The User Character Sheet lets you play the chat as a defined persona. You pick (or create) a [[Character|Setting up Characters]] and bind it to “Your Character” for the current Chat / World. NarratrixAI then exposes that persona to prompts and templates so the model can treat you as an in‑world character rather than a generic user.
 
 - Click Change Character to select who you’re playing.
 - Click the avatar to edit that character’s profile, images, expressions, and description.
