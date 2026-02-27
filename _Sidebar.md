@@ -6,6 +6,7 @@
   - [[Inference Template]]
 - [[Setting Up Characters]]
 - [[Setting Up Agents]]
+  - [[Javascript Node]]
 - [[Starting a Chat/World]]
   - [[Chat Template]]
     - [[Prompt Format Template]]
