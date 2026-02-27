@@ -1,5 +1,3 @@
-# JavaScript Node
-
 The JavaScript node runs custom code inside an agent workflow. Use it to transform data, query or modify chats, characters, and lorebooks, perform calculations, or expose logic as a tool the AI can call mid-conversation.
 
 Every script runs as an **async function** — you can use `await` freely. Your script must `return` a value to produce output. If you return nothing, the output is an empty string.
