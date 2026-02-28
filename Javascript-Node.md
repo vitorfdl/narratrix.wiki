@@ -249,13 +249,6 @@ for (const msg of blank) {
 return `Deleted ${blank.length} blank messages`;
 ```
 
-### Update short-term memory
-
-```js
-await stores.chat.updateShortMemory("user", "The player chose to ally with the bandits.");
-return stores.chat.getShortMemoryContent("user");
-```
-
 ### Dice roll (Tool mode)
 
 Define an Input Schema with `attribute` (number), `difficulty` (number), and `modifier` (number) fields.
