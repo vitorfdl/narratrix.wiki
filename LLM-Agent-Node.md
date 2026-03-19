@@ -40,6 +40,3 @@ Click the settings icon to open the configuration dialog:
 - **The Toolset input accepts multiple connections.** You can wire several JavaScript (Tool mode) or User Choice (Tool mode) nodes into it, giving the AI access to all of them.
 - **Use the Input Prompt Template** to wrap the incoming text with additional instructions. For example: `Summarize the following conversation:\n{{input}}`
 
----
-
-See also: [[Setting Up Agents]] · [[Chat History Node]] · [[Javascript Node]] · [[User Choice Node]]
