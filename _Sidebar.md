@@ -11,6 +11,7 @@
   - [[Creating Characters]]
   - [[Understanding Agents]]
   - [[Memory with Lorebooks]]
+- [[Pre-build]]
 ---
 ### Application
 - [[Setting Up Models]]
@@ -44,3 +45,6 @@
 - [[Settings]]
   - [[Profiles]]
   - [[Censorship]]
+---
+### Resources
+- [[Prebuilt Worlds]]
