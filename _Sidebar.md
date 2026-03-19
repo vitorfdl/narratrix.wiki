@@ -26,7 +26,6 @@
   - [[Expressions]]
   - [[Messages]]
      - [[Summarization]]
-     - [[Prompt Injection]]
   - [[Generate and Quick Actions]]
   - [[Debugging]]
 - [[Lorebooks]]
