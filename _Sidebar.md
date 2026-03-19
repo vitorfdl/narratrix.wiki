@@ -4,7 +4,7 @@
 ### Core Concepts
 - [[Choosing a Model]]
 - [[Creating a World]]
-  - [[Writing Format Templates]]
+  - [[Writing Chat Templates]]
     - [[Example: RPG Roleplay]]
     - [[Example: Choice-Based Novel]]
   - [[Creating a Persona]]
