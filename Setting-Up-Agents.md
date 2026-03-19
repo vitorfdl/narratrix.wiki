@@ -1,5 +1,3 @@
-# Setting Up Agents
-
 Agents are the automation backbone of Narratrix. An agent is a visual workflow — a collection of **nodes** on a canvas that you wire together to make things happen automatically during a chat. Agents can generate AI responses, manage messages, inject prompts, run custom code, and more.
 
 ## How Agents Work
