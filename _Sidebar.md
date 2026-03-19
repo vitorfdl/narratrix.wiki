@@ -1,6 +1,17 @@
 ### Introduction
 - [[Home]]
 ---
+### Core Concepts
+- [[Choosing a Model]]
+- [[Creating a World]]
+  - [[Writing Format Templates]]
+    - [[Example: RPG Roleplay]]
+    - [[Example: Choice-Based Novel]]
+  - [[Creating a Persona]]
+  - [[Creating Characters]]
+  - [[Understanding Agents]]
+  - [[Memory with Lorebooks]]
+---
 ### Application
 - [[Setting Up Models]]
   - [[Inference Template]]
