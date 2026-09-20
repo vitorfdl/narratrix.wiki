@@ -51,6 +51,7 @@ Sections support dynamic placeholders that NarratrixAI resolves at runtime. Comm
 - `{{user}}` — user name or persona
 - `{{char.personality}}` — character Personality / Description
 - `{{chapter.title}}`, `{{chapter.scenario}}`, `{{chapter.instructions}}`
+- `{{char.sheet}}`, `{{char.section_key}}`, `{{char.section_key.field_key}}` — content from the character's [[Character Sheets|Character Sheet]]; `{{user.…}}` reads your persona's sheet
 
 See [[Text Placeholders]] for the full list.
 

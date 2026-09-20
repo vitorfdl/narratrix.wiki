@@ -43,6 +43,8 @@ To use an agent in a chat, you need to add it as a **participant**:
 
 Agents with a **Manual** trigger act like characters — they take their turn in participant order. Agents with event-based triggers (like "After User Message") fire automatically when that event occurs.
 
+Agents with a **Tool** trigger work differently: the chat's AI calls them on its own while writing. See [[Trigger Node]].
+
 ## Debugging Your Agent
 
 The easiest way to understand what your agent is doing:
@@ -59,6 +61,9 @@ Agents come with several types of nodes. Here's a quick overview:
 
 ### Trigger
 - [[Trigger Node]] — Required. Defines *when* your workflow runs.
+
+### Tool
+- **Tool Response** — Sends a result back to the AI that called this agent as a tool. Covered in [[Trigger Node]].
 
 ### Inference
 - [[LLM Agent Node]] — Calls an AI model to generate a response.

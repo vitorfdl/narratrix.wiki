@@ -7,11 +7,36 @@ Every agent workflow must have a **Trigger** node. It defines *when* your agent 
 | **Participant ID** | The ID of the participant related to the trigger event. What this refers to depends on the trigger type (see below). |
 | **Chat ID** | The ID of the chat where the event occurred. |
 
+A **Tool** trigger has its own outputs — see [Tool](#tool) below.
+
 ## Trigger Types
 
 Click the settings icon on the Trigger node to choose when your agent fires.
 
 <!-- IMAGE: Screenshot of the Trigger configuration dialog showing the grouped trigger type list with timing badges (Before/After/Manual/etc.) visible. -->
+
+### Tool
+
+| Type | When it fires | Outputs |
+|------|--------------|---------|
+| **Tool** | Whenever the chat's AI decides to call it while writing a reply. | One output per parameter you define, plus Chat ID. |
+
+A Tool agent doesn't sit in the participant list waiting for its turn. It becomes an ability the model can call on demand, and you attach it to a chat from the [[Tools picker|Chat Template]]. We reach for this when we want the AI to look something up or run a check in the middle of a sentence rather than at a fixed moment in the round.
+
+Setting one up:
+
+1. Pick **Tool** in the Trigger config, then click **Define Tool**.
+2. Give it a **title** and **description**. The title is the name the AI sees; the description tells it when to call the tool, so write it the way you'd brief a player: "Look up a location in the campaign atlas. Call it when the party travels somewhere new."
+3. Add your **parameters**. Each one becomes an output on the Trigger node, filled with whatever the AI supplies when it calls the tool.
+4. Wire the workflow as usual and end it with a **Tool Response** node. Whatever you connect to its Result input is sent back to the AI, which then continues its reply.
+
+<!-- IMAGE: Screenshot of a Tool trigger with two parameter outputs wired into a Javascript node, ending in a Tool Response node. -->
+
+Things we tripped over the first time:
+
+- **[[Chat Message Node]]s do nothing in a Tool agent.** The AI is already mid-reply; a tool returns data, it doesn't post. Use Tool Response instead.
+- **Only the first Tool Response counts.** Keep one per agent.
+- Tool agents live under the **Tools** filter on the [[Agents page|Setting Up Agents]].
 
 ### Flow Control
 
@@ -54,3 +79,4 @@ Click the settings icon on the Trigger node to choose when your agent fires.
 - **Manual + Chat Message**: The agent acts like a character, generating and posting a response when it's their turn.
 - **After User Message + Prompt Injection**: The agent injects context or instructions after the user speaks, before characters generate.
 - **Every X Messages + JavaScript**: Periodic cleanup or summary tasks that run on a schedule.
+- **Tool + JavaScript + Tool Response**: A lookup or rules check the AI can run whenever it needs one, like consulting a [[lorebook|Lorebooks]] or resolving a skill roll against a [[character sheet|Character Sheets]].

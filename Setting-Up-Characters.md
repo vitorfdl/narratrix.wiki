@@ -46,6 +46,12 @@ What to include for roleplay:
 
 ---
 
+## Character Sheet
+
+Beyond free-text personality, a character can carry a structured sheet — stats, inventories, tables — built from a shared template and readable from your prompts. This deserves its own page: see [[Character Sheets]].
+
+---
+
 ## Expression Pack
 
 Expression Packs power the [[Expression|Expressions]] panel in Chat / Worlds so the character’s image can change based on mood or context.

@@ -28,6 +28,9 @@ The workflow pauses at this node and shows a selection popup to the user. Once t
 
 Instead of pausing immediately, the node exposes itself as a callable **tool** for an LLM Agent. The AI decides when to invoke it, supplying its own prompt and choices dynamically.
 
+> Tip  
+> You don't need an agent just to let the chat's AI ask you questions. The same ability is built into the [[Chat Template]] as **Ask the User** under Tools; tick it and you're done. We use that for plain roleplay and only reach for this node when the answer has to feed later nodes in a workflow.
+
 **Output (Tool mode):**
 
 | Output | Description |

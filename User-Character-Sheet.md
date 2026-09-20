@@ -11,11 +11,17 @@ The User Character Sheet lets you play the chat as a defined persona. You pick (
 </p>
 
 
+---
+
+## Persona Sheets
+
+Your persona is a character like any other, so it can carry a structured [[Character Sheets|Character Sheet]] — stats, inventory, whatever your story tracks. Values you fill from a chat stay in that chat, and prompts read them through the `{{user.…}}` placeholders.
+
+---
+
 ## Roadmap
 
 The User Character Sheet will evolve into a central hub for player‑specific data:
 
-- Inventory management and equipment
-- Abilities/skills with rules text
 - Cross‑chapter state shared within a Chat / World
 - Hooks into [[Lorebooks]] and Chat Memory for persistent progression

@@ -17,6 +17,7 @@
 - [[Setting Up Models]]
   - [[Inference Template]]
 - [[Setting Up Characters]]
+  - [[Character Sheets]]
 - [[Setting Up Agents]]
   - [[Trigger Node]]
   - [[LLM Agent Node]]
