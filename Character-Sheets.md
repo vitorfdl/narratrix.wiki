@@ -109,7 +109,7 @@ This is where sheets pay off. Your [[Prompt Format Template]] and [[custom promp
 - `{{char.sheet}}` — the character's entire sheet
 - `{{char.section_key}}` — one section
 - `{{char.section_key.field_key}}` — a single field
-- The `{{user.…}}` equivalents read your persona's sheet (see [[User Character Sheet]])
+- The `{{user.…}}` equivalents read your persona's sheet (see [[User Character Sheet]]), and `{{character.…}}` works as a longer spelling of `{{char.…}}`
 
 We usually inject `{{char.sheet}}` into a Character Context section of the template so the model always knows current stats. If a placeholder shows up unreplaced in the [[Debugging]] view, the key didn't match — hover the field in fill mode and copy the exact placeholder from there.
 
